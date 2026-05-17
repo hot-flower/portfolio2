@@ -1,0 +1,429 @@
+@charset "UFT-8";
+
+body {
+    background-color: #200000;
+}
+
+/* ヘッダー固定 */
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 9999;
+}
+
+/* 背景（青線） */
+.nav-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 0;
+}
+
+.nav-bg img {
+  width: 100%;
+  height: 90px;
+  object-fit: cover;
+}
+
+/* ナビ（ボタン） */
+.nav {
+  position: relative;
+  z-index: 10; /* ←前に出す */
+}
+
+/* 横並び */
+.nav-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+}
+
+/* 左 */
+.nav-left {
+  margin-right: 40px;
+}
+
+/* 右 */
+.nav-right {
+  display: flex;
+  gap: 15px;
+}
+
+/* サイズ */
+.nav img {
+  height: 60px;
+}
+
+.nav {
+  height: 90px;
+  position: relative;
+  z-index: 10;
+  display: flex;            /* ←これ追加 */ 
+}
+
+.nav-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-right {
+  display: flex;
+  gap: 15px;
+}
+
+html {
+  overflow-y: scroll;
+}
+
+.Mozi {
+  color: #fff;
+}
+
+.page-1 {
+  position: relative;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeUpCenter {
+  from {
+    opacity: 0;
+    transform: translate(-50%, -30%);
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%, -50%);
+  }
+}
+
+.hyousi-top {
+  width: 850px;
+  height: auto;
+  margin: 100px auto;
+
+  opacity: 0;
+  transform: translateY(30px);
+  animation: fadeUp 1.5s ease forwards;
+}
+
+.Blooming-me-1 {
+  position: absolute;
+  top: 70%;           /* 上下調整 */
+  left: 50%;          /* 中央基準 */
+  transform: translate(-50%, -50%);
+  width: 500px;       /* サイズ調整 */
+  z-index: 2;opacity: 0;
+  transform: translate(-50%, -40%);
+  animation: fadeUpCenter 1.5s ease forwards;
+  animation-delay: 1s; /* 時間差 */
+}
+
+.page-2 {
+  position: relative;
+  width: 700px;
+  height: 600px;
+  margin: 0% auto;
+}
+
+.utukusiku {
+  position: absolute;
+  width: 400px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+/* 花 */
+.hakanaihana {
+  position: absolute;
+  top: 100px;         /* 文字の下に配置 */
+  left: 50%;
+  transform: translateX(-50%);
+  width: 180px;
+}
+
+/* 赤文字 */
+.font-red {
+  color: #AF1B1B;
+}
+
+.page-3 {
+  position: relative;
+  width: 750px;
+  height: 1200px;
+  margin: 0 auto;
+}
+
+.Profile img {
+  position: absolute;
+  width: 250px;
+}
+
+.My-Photo-haruka img {
+  position: absolute;
+  width: 500px;
+  margin: 10% auto;
+}
+
+.Blooming-me-2 img {
+  position: absolute;
+  width: 300px;
+  top: 280px;
+  right: 0px;
+}
+
+.My-name-is img {
+  position: absolute;
+  left: 50%;
+  width: 600px;
+  top: 470px;
+  transform: translateX(-50%);
+}
+
+.greet {
+  position: absolute;
+  right: 0;
+  color: #fff;
+  font-family: serif;
+  top: 950px;
+  line-height: 1.8;
+}
+
+.page-4 {
+  position: relative;
+  width: 750px;
+  height: 1200px;
+  margin: 0 auto;
+}
+
+.About-Me img {
+  position: absolute;
+  width: 330px;
+  margin-bottom: 50px;
+}
+
+.hazimeni img {
+  position: absolute;
+  width: 700px;
+  left: 50%;
+  top: 15%;
+  transform: translateX(-50%);
+}
+
+.page-5 {
+  position: relative;
+  width: 750px;
+  margin: 300px auto;
+  height: 100px;
+}
+
+.Strong img {
+  position: absolute;
+  width: 300px;
+}
+
+
+.Strong-pic img {
+  position: absolute;
+  top: 200px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 750px;
+}
+
+.page-skill {
+  position: relative;
+  width: 750px;
+  height: 500px;
+  margin: 300px auto;
+}
+
+.My-skill img {
+  position: absolute;
+  width: 330px;
+  margin-top: 30%;
+}
+
+.Soft-Skill img {
+  position: absolute;
+  width: 830px;
+  top: 70%;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.hakanaihana-2 img {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%) scaleY(-1);
+  width: 180px;
+  top: 800px;
+}
+
+.page-6 {
+  position: relative;
+  padding-top: 800px;
+}
+
+/* タイトル */
+.School-Work {
+  margin-left: 190px;
+  margin-bottom: 40px;
+  width: 450px;
+}
+
+/* 横並び */
+.School-content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 80px;
+}
+
+/* 左：画像 */
+.School-left img {
+  width: 500px;
+}
+
+/* 右：説明 */
+.School-right {
+  position: relative;
+}
+
+.School-right img {
+  display: block;
+  width: 470px;
+}
+
+/* ボタンだけ下にずらす */
+.School-right .btn {
+  margin-top: 20px;
+  width: 450px;
+}
+
+
+.page-7 {
+  position: relative;
+  padding-top: 120px;
+}
+
+/* タイトル */
+.Original-Work {
+  margin-left: 190px;
+  margin-bottom: 40px;
+  width: 450px;
+}
+
+/* 横並び */
+.Original-content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 80px;
+}
+
+/* 左：画像 */
+.Original-left img {
+  width: 500px;
+}
+
+/* 右：説明 */
+.Original-right {
+  position: relative;
+}
+
+.Original-right img {
+  display: block;
+  width: 470px;
+}
+
+/* ボタンだけ下にずらす */
+.Original-right .btn {
+  margin-top: 20px;
+  width: 450px;
+}
+
+
+
+.page-8 {
+  position: relative;
+  padding-top: 120px;
+}
+
+/* タイトル */
+.Other-Work {
+  margin-left: 190px;
+  margin-bottom: 40px;
+  width: 300px;
+}
+
+/* 横並び */
+.Other-content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 80px;
+}
+
+/* 左：画像 */
+.Other-left img {
+  width: 500px;
+}
+
+/* 右：説明 */
+.Other-right {
+  position: relative;
+}
+
+.Other-right img {
+  display: block;
+  width: 470px;
+}
+
+/* ボタンだけ下にずらす */
+.Other-right .btn {
+  margin-top: 20px;
+  width: 450px;
+}
+
+footer {
+  position: relative;
+  width: 750px;
+  height: 500px;
+  margin: 0% auto;
+  top: 200px;
+}
+
+footer img {
+  position: absolute;
+  width: 600px;
+  right: 0%;
+}
+
+.fade-up {
+  opacity: 0;
+  transform: translateY(50px);
+  transition: all 0.8s ease;
+}
+
+.fade-up.is-show {
+  opacity: 1;
+  transform: translateY(0);
+}

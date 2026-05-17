@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_レイヤー_2" data-name="レイヤー 2" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 285.81 55.19">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: url(#_名称未設定グラデーション_11);
+      }
+
+      .cls-2 {
+        fill: #771818;
+      }
+
+      .cls-3, .cls-4 {
+        stroke: #fff;
+      }
+
+      .cls-3, .cls-4, .cls-5 {
+        stroke-miterlimit: 10;
+        stroke-width: .75px;
+      }
+
+      .cls-3, .cls-5 {
+        fill: none;
+      }
+
+      .cls-4 {
+        fill: #fff;
+      }
+
+      .cls-5 {
+        stroke: url(#_名称未設定グラデーション_27);
+      }
+
+      .cls-6 {
+        letter-spacing: -.5em;
+      }
+
+      .cls-7 {
+        fill: #ffed83;
+        font-family: HGMinchoB, HGMinchoB;
+        font-size: 16.32px;
+      }
+    </style>
+    <linearGradient id="_名称未設定グラデーション_11" data-name="名称未設定グラデーション 11" x1="0" y1="28.71" x2="208.48" y2="28.71" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#771818"/>
+      <stop offset="1" stop-color="#200000"/>
+    </linearGradient>
+    <linearGradient id="_名称未設定グラデーション_27" data-name="名称未設定グラデーション 27" x1="5.62" y1="28.71" x2="202.85" y2="28.71" gradientTransform="translate(75.53 132.95) rotate(-90)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset="1" stop-color="#200000"/>
+    </linearGradient>
+  </defs>
+  <g id="_レイヤー_1-2" data-name="レイヤー 1">
+    <path class="cls-2" d="M226.63,28.97s4.94,9.54,14.74,15.08c0,0,5.98,2.5,7.86-.85,0,0,2.06-3.74-2.58-10.71,0,0-.72-5.23-4.31-7.3,0,0-.42-.2-5.14-1.32l-11.78-3.1s-5.55.56,1.21,8.2Z"/>
+    <g>
+      <circle class="cls-4" cx="268.78" cy="17.03" r="1.5"/>
+      <g>
+        <line class="cls-3" x1="285.81" y1="17.03" x2="272.83" y2="17.03"/>
+        <line class="cls-3" x1="264.73" y1="17.03" x2="251.75" y2="17.03"/>
+      </g>
+      <g>
+        <line class="cls-3" x1="268.78" y1="0" x2="268.78" y2="12.98"/>
+        <line class="cls-3" x1="268.78" y1="21.08" x2="268.78" y2="34.07"/>
+      </g>
+    </g>
+    <g>
+      <circle class="cls-4" cx="237.3" cy="41.95" r=".69"/>
+      <g>
+        <line class="cls-3" x1="245.18" y1="41.95" x2="239.17" y2="41.95"/>
+        <line class="cls-3" x1="235.42" y1="41.95" x2="229.42" y2="41.95"/>
+      </g>
+      <g>
+        <line class="cls-3" x1="237.3" y1="34.07" x2="237.3" y2="40.07"/>
+        <line class="cls-3" x1="237.3" y1="43.82" x2="237.3" y2="49.83"/>
+      </g>
+    </g>
+    <rect class="cls-1" y="2.92" width="208.48" height="51.57"/>
+    <rect class="cls-5" x="84.45" y="-69.53" width="39.57" height="196.48" transform="translate(132.95 -75.53) rotate(90)"/>
+    <text class="cls-7" transform="translate(62.3 35.68)"><tspan x="0" y="0">一覧へ　</tspan><tspan class="cls-6" x="65.3" y="0">》》</tspan></text>
+    <path class="cls-2" d="M184.85,21.78s-.83,5.55,7.02,13.57c0,0,3.79,4.23,8.31,4.22,0,0,3.61-2.15,3.06-4.81,0,0,4.27-.22,2.74-3.72,0,0-7.96-13.05-21.13-9.25Z"/>
+    <path class="cls-2" d="M209.46,42.73s2.4,12.01,12.44,12.45c0,0,4.06-2.47.26-3.17,0,0-9.55-4.63-11.4-9.68,0,0-1.27-3.65-1.3.4Z"/>
+  </g>
+</svg>

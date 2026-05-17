@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>haruka-Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="header">
+
+  <!-- 背景 -->
+  <div class="nav-bg">
+    <img src="img/nav.svg" alt="">
+  </div>
+
+  <!-- ボタン -->
+  <nav class="nav">
+    <div class="nav-inner">
+
+      <div class="nav-left">
+        <a href="#"><img src="img/TOP button.svg"></a>
+      </div>
+
+      <div class="nav-right">
+        <a href="School Work.html"><img src="img/School button.svg"></a>
+        <a href="Original Work.html"><img src="img/Original button.svg"></a>
+        <a href="Other.html"><img src="img/Other button.svg"></a>
+      </div>
+
+    </div>
+  </nav>
+
+</header>
+    
+    <section class="page-1">
+            <div class="hyousi-top">
+              <img src="img/hyousi.svg" alt="Portfolio1"> <!--表紙-->
+            </div>
+            <div class="Blooming-me-1">
+              <img src="img/Blooming me.svg" alt="">
+            </div>
+        </section>
+    
+    <section class="page-2">
+    
+      <div class="hakanaihana">
+        <img src="img/hakanaihana.svg" alt="Portfolio2">
+      </div>
+
+      <div class="utukusiku">
+        <img src="img/utukusiku.svg" alt="">
+      </div>
+    </section>
+        
+<section class="page-3"> <!--自己紹介-->
+  
+  <div class="Profile">
+    <img src="img/Profile.svg" alt="Profile">
+  </div>
+
+  <div class="My-Photo-haruka">
+    <img src="img/my photo.png" alt="my photo">
+  </div>
+
+  <p class="greet">
+    こんにちは！私の名前は鈴木温<span class="font-red">花</span>(スズキハルカ)といいます。<br>ポートフォリオは好きなデザインであるレトロチックでシックな印象になるようにし、<br>私の名前である「温かい<span class="font-red">花</span>」をテーマに制作しました。<br>少々ダークな色見も使っていますが、温かさが引き立つようにという思いもこめて使いました。
+  </p>
+
+  <div class="Blooming-me-2">
+    <img src="img/Blooming me.svg" alt="">
+  </div>
+
+  <div class="My-name-is">
+    <img src="img/My-name-is.svg" alt="">
+  </div>
+
+</section>
+
+<section class="page-4">
+  
+  <div class="About-Me">
+  <img src="img/About me.svg">
+</div>
+
+<div class="hazimeni">
+  <img src="img/hazimeni.svg" alt="">
+</div>
+
+</section>
+
+<section class="page-5"> <!--私の強み・Skill-->
+            <div class="Strong">
+                <img src="img/Strong.svg" alt="">
+            </div>
+            <div class="Strong-pic">
+                <img src="img/Strong-pic.svg" alt="">
+            </div>
+
+        </section>
+
+  <section class="page-skill">
+
+    <div class="My-skill">
+      <img src="img/My Skill.svg" alt="">
+    </div>
+    
+    <div class="Soft-Skill">
+      <img src="img/Soft-Skill.svg" alt="">
+    </div>
+    
+    <div class="hakanaihana-2">
+      <img src="img/hakanaihana.svg" alt=""><!--儚い花素材-->
+    </div>
+    
+  </section>
+
+  <section class="page-6"> <!--課題制作-->
+            <div class="School-Work">
+                <img src="img/School Work.svg" alt="">
+            </div>
+              <!-- メイン横並び -->
+  <div class="School-content">
+    <!-- 左：写真 -->
+    <div class="School-left">
+      <img src="img/School_Work_photo.jpg" alt="">
+    </div>
+
+    <!-- 右：説明 -->
+    <div class="School-right">
+      <img src="img/School_Work_pic.svg" alt="">
+      <a href="School Work.html"><img class="btn" src="img/button.svg" alt=""></a>
+    </div>
+</div>
+</section>
+
+</section>
+
+        <section class="page-7"> <!--課題制作-->
+            <div class="Original-Work">
+                <img src="img/Original Work.svg" alt="">
+            </div>
+              <!-- メイン横並び -->
+  <div class="Original-content">
+    <!-- 左：写真 -->
+    <div class="Original-left">
+      <img src="img/Original_Work_photo.jpg" alt="">
+    </div>
+
+    <!-- 右：説明 -->
+    <div class="Original-right">
+      <img src="img/Original_Work_pic.svg" alt="">
+      <a href="School Work.html"><img class="btn" src="img/button.svg" alt=""></a>
+    </div>
+</div>
+</section>
+
+        <section class="page-8"> <!--課題制作-->
+            <div class="Other-Work">
+                <img src="img/Other.svg" alt="">
+            </div>
+              <!-- メイン横並び -->
+  <div class="Other-content">
+    <!-- 左：写真 -->
+    <div class="Other-left">
+      <img src="img/Other_photo.jpg" alt="">
+    </div>
+
+    <!-- 右：説明 -->
+    <div class="Other-right">
+      <img src="img/Other_pic.svg" alt="">
+      <a href="Other.html"><img class="btn" src="img/button.svg" alt=""></a>
+    </div>
+</div>
+</section>
+    </main>
+    <footer class="fade-up js-fade"> <!--ラスト-->
+        <img src="img/Thank you.svg" alt="">
+    </footer>
+    <script>
+const targets = document.querySelectorAll('.js-fade');
+
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('is-show');
+    }
+  });
+});
+
+targets.forEach(target => {
+  observer.observe(target);
+});
+</script>
+</body>
+</html>

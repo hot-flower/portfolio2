@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/Original Work.css">
+    <title>haruka-Original</title>
+</head>
+<body>
+<header class="header">
+
+  <!-- 背景 -->
+  <div class="nav-bg">
+    <img src="img/nav.svg" alt="">
+  </div>
+
+  <!-- ボタン -->
+  <nav class="nav">
+    <div class="nav-inner">
+
+      <div class="nav-left">
+        <a href="index.html"><img src="img/TOP button.svg"></a>
+      </div>
+
+      <div class="nav-right">
+        <a href="School Work.html"><img src="img/School button.svg"></a>
+        <a href="#"><img src="img/Original button.svg"></a>
+        <a href="Other.html"><img src="img/Other button.svg"></a>
+      </div>
+
+    </div>
+  </nav>
+
+</header>
+
+<main>
+  <div class="Original-Work-total">  <!-- School Work -->
+    <img src="img/Original Work.svg" alt="">
+</div>
+
+  <section class="logo-total">
+    <div class="logo-title">  <!-- タイトル -->
+    <img src="img/logo-title.svg" alt="">
+  </div>
+
+  <div class="logo-photo">  <!-- ロゴ -->
+    <img src="img/logo-photo.svg" alt="logo-photo">
+  </div>
+
+  <div class="logo-true">  <!-- 使用ソフト・制作期間・ターゲット -->
+    <img src="img/logo-true.svg" alt="">
+  </div>
+
+  <div class="seisaku-1">  <!-- 制作した思い -->
+    
+      <h3>制作した思い</h3>
+    
+      <p>自分のイニシャルである「S」（左）と「H」（右）を組み合わせ、ブランドロゴのような印象になるよう制作しました。オレンジを使用した理由は、自分の内なる力強さや挑戦心を表現するイメージカラーとして取り入れたためです。</p>
+  
+  </div>
+
+  <div class="kuhuu-1">  <!-- 工夫した点 -->
+      <h3>工夫した点</h3>
+    
+    <ul>
+      <li>性別を問わず使用できるよう、洗練されたシンプルなデザインと視認性の高さを意識</li>
+      <li>堅い印象になりすぎないよう、曲線と直線をバランスよく組み合わせた</li>
+    </ul>
+  
+  </div>
+
+  <div class="logo-color">  <!-- カラー -->
+    <img src="img/logo-color.svg" alt="">
+  </div>
+
+
+  </section>
+  
+  <section class="comedy-total">  <!-- コメディーポスター -->
+    <div class="comedy-title">
+    <img src="img/restaurant-title.svg" alt="">
+  </div>
+
+  <div class="comedy-photo">  <!-- コメディーポスター写真 -->
+    <img src="img/comedy-photo.png" alt="restaurant-photo">
+  </div>
+
+  <div class="comedy-true">  <!-- 使用ソフト・制作期間・ターゲット -->
+    <img src="img/comedy-true.svg" alt="">
+  </div>
+
+  <div class="seisaku-2">  <!-- 制作した思い -->
+    
+      <h3>制作した思い</h3>
+    
+      <p>学校行事である芸術鑑賞会の表紙として依頼を受け、制作したポスターです。「お笑いライブ」というテーマに対し、あえてユーモラスな表現ではなく、モノクロを基調としたスタイリッシュなデザインにすることで、印象に残るビジュアルを目指しました。</p>
+  
+  </div>
+
+  <div class="kuhuu-2">  <!-- 工夫した点 -->
+      <h3>工夫した点</h3>
+    
+    <ul>
+      <li>「く」の字を意識した視線誘導により、タイトルから開催日時へ自然に視線が流れる構成にした</li>
+      <li>マイクコードを一筆書きのように描くことで「芸」の文字を表現し、イベントテーマをビジュアルとして印象づけた</li>
+    </ul>
+    <img src="img/comedy-color.svg" alt="">
+  
+  </div>
+</section>
+
+</main>
+
+<footer class="fade-up js-fade"> <!--ラスト-->
+        <img src="img/Thank you.svg" alt="">
+    </footer>
+    <script>
+const targets = document.querySelectorAll('.js-fade');
+
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('is-show');
+    }
+  });
+});
+
+targets.forEach(target => {
+  observer.observe(target);
+});
+</script>
+</body>
+</html>

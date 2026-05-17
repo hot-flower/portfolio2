@@ -1,0 +1,373 @@
+@charset "UFT-8";
+
+body {
+    background-color: #200000;
+}
+
+/* ヘッダー固定 */
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 9999;
+}
+
+/* 背景（青線） */
+.nav-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 0;
+}
+
+.nav-bg img {
+  width: 100%;
+  height: 90px;
+  object-fit: cover;
+}
+
+/* ナビ（ボタン） */
+.nav {
+  position: relative;
+  z-index: 10;
+}
+
+/* 横並び */
+.nav-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+}
+
+/* 左 */
+.nav-left {
+  margin-right: 40px;
+}
+
+/* 右 */
+.nav-right {
+  display: flex;
+  gap: 15px;
+}
+
+/* サイズ */
+.nav img {
+  height: 60px;
+}
+
+.nav {
+  height: 90px;
+  position: relative;
+  z-index: 10;
+  display: flex;
+}
+
+.nav-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-right {
+  display: flex;
+  gap: 15px;
+}
+
+html {
+  overflow-y: scroll;
+}
+
+.spr {
+    color: #fff;
+}
+
+.School-Work-total {/* トップタイトル */
+  position: relative;
+  margin: 0% auto;
+  top: 250px;
+  height: 800px;
+  width: 750px;
+}
+
+.School-Work-total img {
+  position: absolute;
+  width: 600px;
+  left: 50%;
+  transform: translate(-50%);
+  animation: fadeUp 1s ease-out forwards;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translate(-50%, 30px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translate(-50%, 0);
+  }
+}
+
+.sneaker-total { /* スニーカー */
+  position: relative;
+  width: 750px;
+  height: 1230px;
+  margin: 0% auto;
+}
+
+.sneaker-title {
+  position: absolute;
+  width: 70%;
+  left: 50%;
+  transform: translate(-50%);
+}
+
+.sneaker-photo img {
+  position: absolute;
+  height: 300px;
+  margin-top: 130px;
+  left: 50%;
+  transform: translate(-50%);
+}
+
+.sneaker-true img {
+  position: absolute;
+  top: 500px;
+  width: 650px;
+  left: 50%;
+  transform: translate(-50%);
+}
+
+.seisaku-1 {
+  position: relative;
+  width: 750px;
+  top: 630px;
+  margin: 0% auto;
+}
+
+.seisaku-1 h3 {
+  position: absolute;
+  color: #ffed83;
+  font-family: serif;
+  font-size: 20px;
+}
+
+.seisaku-1 p {
+  position: absolute;
+  color: #fff;
+  font-family: serif;
+  top:45px;
+  font-size: 16px;
+}
+
+.kuhuu-1 h3 {
+  position: absolute;
+  color: #ffed83;
+  font-family: serif;
+  font-size: 20px;
+  top: 790px;
+}
+
+.kuhuu-1 ul {
+  position: absolute;
+  color: #fff;
+  font-family: serif;
+  top: 835px;
+  font-size: 16px;
+}
+
+.sneaker-color {
+  position: absolute;
+  left: 50%;
+  transform: translate(-50%,-50%);
+  width: 250px;
+  top: 1070px;
+}
+
+
+
+.restaurant-total { /* レストラン */
+  position: relative;
+  width: 750px;
+  height: 1395px;
+  margin: 0% auto;
+}
+
+.restaurant-title {
+  position: absolute;
+  width: 70%;
+  left: 50%;
+  transform: translate(-50%);
+}
+
+.restaurant-photo img {
+  position: absolute;
+  height: 450px;
+  margin-top: 130px;
+  left: 50%;
+  transform: translate(-50%);
+}
+
+.restaurant-true img {
+  position: absolute;
+  top: 650px;
+  width: 650px;
+  left: 50%;
+  transform: translate(-50%);
+}
+
+.seisaku-2 {
+  position: relative;
+  width: 750px;
+  top: 780px;
+  margin: 0% auto;
+}
+
+.seisaku-2 h3 {
+  position: absolute;
+  color: #ffed83;
+  font-family: serif;
+  font-size: 20px;
+}
+
+.seisaku-2 p {
+  position: absolute;
+  color: #fff;
+  font-family: serif;
+  top:45px;
+  font-size: 16px;
+}
+
+.kuhuu-2 h3 {
+  position: absolute;
+  color: #ffed83;
+  font-family: serif;
+  font-size: 20px;
+  top: 940px;
+}
+
+.kuhuu-2 ul {
+  position: absolute;
+  color: #fff;
+  font-family: serif;
+  top: 985px;
+  font-size: 16px;
+}
+
+.kuhuu-2 img {
+  position: absolute;
+  left: 50%;
+  transform: translate(-50%,-50%);
+  width: 250px;
+  top: 1215px;
+}
+
+
+
+.Instagram-total { /* インスタ */
+  position: relative;
+  width: 750px;
+  height: 1635px;
+  margin: 0% auto;
+}
+
+.Instagram-title {
+  position: absolute;
+  width: 70%;
+  left: 50%;
+  transform: translate(-50%);
+}
+
+.Instagram-photo img {
+  position: absolute;
+  height: 600px;
+  margin-top: 130px;
+  left: 50%;
+  transform: translate(-50%);
+}
+
+.Instagram-true img {
+  position: absolute;
+  top: 800px;
+  width: 650px;
+  left: 50%;
+  transform: translate(-50%);
+}
+
+.seisaku-3 {
+  position: relative;
+  width: 750px;
+  top: 930px;
+  margin: 0% auto;
+}
+
+.seisaku-3 h3 {
+  position: absolute;
+  color: #ffed83;
+  font-family: serif;
+  font-size: 20px;
+}
+
+.seisaku-3 p {
+  position: absolute;
+  color: #fff;
+  font-family: serif;
+  top:45px;
+  font-size: 16px;
+}
+
+.kuhuu-3 h3 {
+  position: absolute;
+  color: #ffed83;
+  font-family: serif;
+  font-size: 20px;
+  top: 1090px;
+}
+
+.kuhuu-3 ul {
+  position: absolute;
+  color: #fff;
+  font-family: serif;
+  top: 1135px;
+  font-size: 16px;
+}
+
+.Instagram-color {
+  position: absolute;
+  left: 50%;
+  transform: translate(-50%,-50%);
+  width: 250px;
+  top: 1365px;
+}
+
+footer {
+  position: relative;
+  width: 750px;
+  height: 500px;
+  margin: 0% auto;
+}
+
+footer img {
+  position: absolute;
+  width: 600px;
+  right: 0%;
+}
+
+.fade-up {
+  opacity: 0;
+  transform: translateY(50px);
+  transition: all 0.8s ease;
+}
+
+.fade-up.is-show {
+  opacity: 1;
+  transform: translateY(0);
+}

@@ -1,0 +1,369 @@
+@charset "UFT-8";
+
+body {
+    background-color: #200000;
+}
+
+/* ヘッダー固定 */
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 9999;
+}
+
+/* 背景（青線） */
+.nav-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 0;
+}
+
+.nav-bg img {
+  width: 100%;
+  height: 90px;
+  object-fit: cover;
+}
+
+/* ナビ（ボタン） */
+.nav {
+  position: relative;
+  z-index: 10; /* ←前に出す */
+}
+
+/* 横並び */
+.nav-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+}
+
+/* 左 */
+.nav-left {
+  margin-right: 40px;
+}
+
+/* 右 */
+.nav-right {
+  display: flex;
+  gap: 15px;
+}
+
+/* サイズ */
+.nav img {
+  height: 60px;
+}
+
+.nav {
+  height: 90px;
+  position: relative;
+  z-index: 10;
+  display: flex;
+}
+
+.nav-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-right {
+  display: flex;
+  gap: 15px;
+}
+
+html {
+  overflow-y: scroll;
+}
+
+.Other-total {/* トップタイトル */
+  position: relative;
+  margin: 0% auto;
+  top: 250px;
+  height: 800px;
+  width: 750px;
+}
+
+.Other-total img {
+  position: absolute;
+  width: 350px;
+  left: 50%;
+  transform: translate(-50%);
+  animation: fadeUp 1s ease-out forwards;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translate(-50%, 30px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translate(-50%, 0);
+  }
+}
+
+.side-total { /* side effect */
+  position: relative;
+  width: 750px;
+  height: 1330px;
+  margin: 0% auto;
+}
+
+.side-title {
+  position: absolute;
+  width: 70%;
+  left: 50%;
+  transform: translate(-50%);
+}
+
+.side-photo img {
+  position: absolute;
+  height: 400px;
+  margin-top: 130px;
+  left: 50%;
+  transform: translate(-50%);
+}
+
+.side-true img {
+  position: absolute;
+  top: 600px;
+  width: 650px;
+  left: 50%;
+  transform: translate(-50%);
+}
+
+.seisaku-1 {
+  position: relative;
+  width: 750px;
+  top: 730px;
+  margin: 0% auto;
+}
+
+.seisaku-1 h3 {
+  position: absolute;
+  color: #ffed83;
+  font-family: serif;
+  font-size: 20px;
+}
+
+.seisaku-1 p {
+  position: absolute;
+  color: #fff;
+  font-family: serif;
+  top:45px;
+  font-size: 16px;
+}
+
+.kuhuu-1 h3 {
+  position: absolute;
+  color: #ffed83;
+  font-family: serif;
+  font-size: 20px;
+  top: 890px;
+}
+
+.kuhuu-1 ul {
+  position: absolute;
+  color: #fff;
+  font-family: serif;
+  top: 935px;
+  font-size: 16px;
+}
+
+.side-color {
+  position: absolute;
+  left: 50%;
+  transform: translate(-50%,-50%);
+  width: 250px;
+  top: 1170px;
+}
+
+
+
+.kiritu-total { /* 規律の中の赤 */
+  position: relative;
+  width: 750px;
+  height: 1435px;
+  margin: 0% auto;
+}
+
+.kiritu-title {
+  position: absolute;
+  width: 70%;
+  left: 50%;
+  transform: translate(-50%);
+}
+
+.kiritu-photo img {
+  position: absolute;
+  height: 500px;
+  margin-top: 130px;
+  left: 50%;
+  transform: translate(-50%);
+}
+
+.kiritu-true img {
+  position: absolute;
+  top: 700px;
+  width: 650px;
+  left: 50%;
+  transform: translate(-50%);
+}
+
+.seisaku-2 {
+  position: relative;
+  width: 750px;
+  top: 830px;
+  margin: 0% auto;
+}
+
+.seisaku-2 h3 {
+  position: absolute;
+  color: #ffed83;
+  font-family: serif;
+  font-size: 20px;
+}
+
+.seisaku-2 p {
+  position: absolute;
+  color: #fff;
+  font-family: serif;
+  top:45px;
+  font-size: 16px;
+}
+
+.kuhuu-2 h3 {
+  position: absolute;
+  color: #ffed83;
+  font-family: serif;
+  font-size: 20px;
+  top: 990px;
+}
+
+.kuhuu-2 ul {
+  position: absolute;
+  color: #fff;
+  font-family: serif;
+  top: 1035px;
+  font-size: 16px;
+}
+
+.kuhuu-2 img {
+  position: absolute;
+  left: 50%;
+  transform: translate(-50%,-50%);
+  width: 250px;
+  top: 1265px;
+}
+
+
+
+.kabutoni-total { /* 兜煮 */
+  position: relative;
+  width: 750px;
+  height: 1430px;
+  margin: 0% auto;
+}
+
+.kabutoni-title {
+  position: absolute;
+  width: 70%;
+  left: 50%;
+  transform: translate(-50%);
+}
+
+.kabutoni-photo img {
+  position: absolute;
+  height: 400px;
+  margin-top: 130px;
+  left: 50%;
+  transform: translate(-50%);
+}
+
+.kabutoni-true img {
+  position: absolute;
+  top: 600px;
+  width: 650px;
+  left: 50%;
+  transform: translate(-50%);
+}
+
+.seisaku-3 {
+  position: relative;
+  width: 750px;
+  top: 730px;
+  margin: 0% auto;
+}
+
+.seisaku-3 h3 {
+  position: absolute;
+  color: #ffed83;
+  font-family: serif;
+  font-size: 20px;
+}
+
+.seisaku-3 p {
+  position: absolute;
+  color: #fff;
+  font-family: serif;
+  top:45px;
+  font-size: 16px;
+}
+
+.kuhuu-3 h3 {
+  position: absolute;
+  color: #ffed83;
+  font-family: serif;
+  font-size: 20px;
+  top: 890px;
+}
+
+.kuhuu-3 ul {
+  position: absolute;
+  color: #fff;
+  font-family: serif;
+  top: 935px;
+  font-size: 16px;
+}
+
+.kabutoni-color {
+  position: absolute;
+  left: 50%;
+  transform: translate(-50%,-50%);
+  width: 250px;
+  top: 1165px;
+}
+
+footer {
+  position: relative;
+  width: 750px;
+  height: 500px;
+  margin: 0% auto;
+}
+
+footer img {
+  position: absolute;
+  width: 600px;
+  right: 0%;
+}
+
+.fade-up {
+  opacity: 0;
+  transform: translateY(50px);
+  transition: all 0.8s ease;
+}
+
+.fade-up.is-show {
+  opacity: 1;
+  transform: translateY(0);
+}
